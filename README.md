@@ -8,7 +8,6 @@ Deriva de: [MPF00462972](https://github.com/justiciaparamargarita/mpf00462972)
 
 ## Archivos
 
-- 2023-12-26 [Mail «Eliminación de partes de una historia clínica» · yo → denuncias@](2023/12/26/eliminacion-de-partes-de-una-historia-cl.e2285.md)
 - 2023-12-27 [Denuncia unidad intervencion temprana](2023/12/27/denuncia_unidad_intervencion_temprana.e0655.md)
 - 2023-12-29 [Mail «Re: DEN01120974» · yo → denuncias@](2023/12/29/den01120974.e0652.md)
 - 2023-12-29 [Mail «Re: DEN01120974» · yo → denuncias@](2023/12/29/den01120974.e0653.md)
